@@ -14,7 +14,7 @@ The Farming Operation Data Store (FODS) service is a common component to support
 
 FODS subscribes to events across the FCP ecosystem via an AWS SQS queue. These events are persisted and precompiled into a data model which can be queried via REST API endpoints.
 
-The Data Access Layer (DAL) is intended to be the primary consumer of the FODS service.  This stub is therefore intended to support development of the FODS service in isolation by simulating the behaviour of the DAL.
+The Data Access Layer (DAL) is intended to be the primary consumer of the FODS service. This stub is therefore intended to support development of the FODS service in isolation by simulating the behaviour of the DAL.
 
 ## Requirements
 
@@ -62,17 +62,17 @@ npm run docker:test:watch
 
 In CDP, outbound traffic goes through a proxy using Node.js native proxy support. The following must be set via cdp-app-config, and config validation fails at startup if any are missing when `ENVIRONMENT` is set to anything other than `local`:
 
-| Variable | Value |
-|---|---|
-| `NODE_USE_ENV_PROXY` | `1` (Node.js ignores any other value) |
-| `HTTPS_PROXY` | `http://localhost:3128` |
-| `NO_PROXY` | Comma separated hosts that bypass the proxy |
+| Variable             | Value                                       |
+| -------------------- | ------------------------------------------- |
+| `NODE_USE_ENV_PROXY` | `1` (Node.js ignores any other value)       |
+| `HTTPS_PROXY`        | `http://localhost:3128`                     |
+| `NO_PROXY`           | Comma separated hosts that bypass the proxy |
 
 ## GraphQL API
 
 The DAL stub exposes a GraphQL API following similar principles to the actual DAL using Apollo Server.
 
-When running locally, Apollo explorer can be used to explore and test the GraphQL API once the application is running.  This can be accessed at `http://localhost:3001/graphql`
+When running locally, Apollo explorer can be used to explore and test the GraphQL API once the application is running. This can be accessed at `http://localhost:3001/graphql`
 
 ### Example queries
 
@@ -99,6 +99,7 @@ query Message($correlationId: String!) {
 ```
 
 ##### Variables
+
 ```json
 {
   "correlationId": "79389915-7275-457a-b8ca-8bf206b2e67b"
@@ -117,6 +118,7 @@ curl -X POST \
 ##### Example 2: Fetching All Messages with Filters
 
 #### GraphQL Query
+
 ```graphql
 query GetMessages($filters: MessageFilters) {
   messages(filters: $filters) {
@@ -142,6 +144,7 @@ query GetMessages($filters: MessageFilters) {
 ```
 
 #### Variables
+
 ```json
 {
   "filters": {
@@ -154,6 +157,7 @@ query GetMessages($filters: MessageFilters) {
 ```
 
 #### cURL Command
+
 ```bash
 curl -X POST \
   -H "Content-Type: application/json" \
@@ -168,6 +172,7 @@ curl -X POST \
 ### Example 3: Fetching Paginated Messages
 
 #### GraphQL Query
+
 ```graphql
 query GetMessages($filters: MessageFilters) {
   messages(filters: $filters) {
@@ -193,6 +198,7 @@ query GetMessages($filters: MessageFilters) {
 ```
 
 #### Variables
+
 ```json
 {
   "filters": {
@@ -205,6 +211,7 @@ query GetMessages($filters: MessageFilters) {
 ```
 
 #### cURL Command
+
 ```bash
 curl -X POST \
   -H "Content-Type: application/json" \
