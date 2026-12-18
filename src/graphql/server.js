@@ -26,10 +26,3 @@ export async function start () {
     await apolloServer.start()
   }
 }
-
-export async function stop () {
-  if (apolloServer.internals.state.phase === 'started') {
-    console.log('Stopping Apollo Server...')
-    await apolloServer.stop()
-  }
-}
