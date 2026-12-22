@@ -40,7 +40,7 @@
     "@graphql-tools/load-files": "7.0.1",
     "@graphql-tools/merge": "9.2.7",
     "@graphql-tools/schema": "10.1.4",
-    "@hapi/hapi": "21.4.9",
+    "@hapi/hapi": "21.4.14",
     "@hapi/wreck": "18.1.2",
     "aws-embedded-metrics": "4.2.0",
     "convict": "6.2.5",
