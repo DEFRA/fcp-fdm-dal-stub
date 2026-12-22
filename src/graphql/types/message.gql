@@ -16,9 +16,9 @@ type Event {
   type: String!
   source: String!
   id: String!
-  time: String!  
+  time: String!
   subject: String
-  datacontenttype: String  
+  datacontenttype: String
   data: EventData
 }
 
@@ -26,7 +26,7 @@ type EventData {
   correlationId: String!
   recipient: String!
   statusDetails: StatusDetails
-  content: EventContent  
+  content: EventContent
   crn: BigInt
   sbi: Int
   sourceSystem: String
