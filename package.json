@@ -37,7 +37,7 @@
     "@as-integrations/hapi": "2.0.2",
     "@defra/hapi-tracing": "1.30.2",
     "@elastic/ecs-pino-format": "1.5.0",
-    "@graphql-tools/load-files": "7.0.1",
+    "@graphql-tools/load-files": "8.0.11",
     "@graphql-tools/merge": "10.0.11",
     "@graphql-tools/schema": "11.0.11",
     "@hapi/hapi": "21.4.14",
