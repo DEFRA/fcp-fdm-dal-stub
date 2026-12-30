@@ -45,7 +45,7 @@
     "aws-embedded-metrics": "4.2.1",
     "convict": "6.2.5",
     "convict-format-with-validator": "6.2.0",
-    "graphql": "16.11.0",
+    "graphql": "17.1.0",
     "hapi-pino": "13.0.0",
     "hapi-pulse": "4.0.0",
     "joi": "17.13.9",
